@@ -1,14 +1,5 @@
 [
   {
-    "room": "ACR Poker",
-    "title": "Spooky College Football Playoffs Freeroll",
-    "prize": "$500",
-    "startsAt": "2026-12-05T22:00:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "llabtoofaacn"
-  },
-  {
     "room": "CoinPoker",
     "title": "Freeroll Step [2] to ₮215 CoinMillion",
     "prize": "$250",
@@ -97,5 +88,41 @@
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "WPT Global",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T16:00:00-03:00",
+    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T16:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "BC Poker",
+    "title": "$100 Exclusive Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-06T17:00:00-03:00",
+    "registerUrl": "https://bc.poker/a/POFFES",
+    "promoCode": "POFFES",
+    "password": "5287"
+  },
+  {
+    "room": "888poker",
+    "title": "PokerNews Exclusive Freeroll",
+    "prize": "$150",
+    "startsAt": "2026-12-06T17:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": "SNOWMAN"
   }
 ]
