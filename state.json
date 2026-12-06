@@ -1,10 +1,11 @@
 {
-  "last_found_at": "2026-12-05T18:37:29.101673+00:00",
+  "last_found_at": "2026-12-06T00:32:50.561157+00:00",
   "posted_today": {
     "date": "2026-12-05",
     "rooms": {
       "ggpoker": 1,
-      "coinpoker": 1
+      "coinpoker": 1,
+      "acr": 1
     }
   }
 }
