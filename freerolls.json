@@ -1,36 +1,9 @@
 [
   {
     "room": "CoinPoker",
-    "title": "Freeroll Step [2] to ₮215 CoinMillion",
-    "prize": "$250",
-    "startsAt": "2026-12-06T12:05:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
-    "startsAt": "2026-12-06T13:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "WPT Global",
-    "title": "CardsChat $100 Bronze Level Freeroll",
-    "prize": "$100",
-    "startsAt": "2026-12-06T14:00:00-03:00",
-    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-06T14:00:00-03:00",
+    "startsAt": "2026-12-06T15:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
@@ -45,15 +18,6 @@
     "password": null
   },
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-06T15:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "RedStar Poker",
     "title": "Worldpokerdeals Freeroll",
     "prize": "€50",
@@ -63,9 +27,27 @@
     "password": "WPDDEC"
   },
   {
+    "room": "WPT Global",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T16:00:00-03:00",
+    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
+    "promoCode": null,
+    "password": "WELCOMEDEC"
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T16:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
     "room": "888poker",
-    "title": "BankrollMob's Freeroll",
-    "prize": "$150",
+    "title": "Freebuy PokerDicas 888",
+    "prize": "$50",
     "startsAt": "2026-12-06T16:00:00-03:00",
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
@@ -82,39 +64,12 @@
   },
   {
     "room": "888poker",
-    "title": "Freebuy PokerDicas 888",
-    "prize": "$50",
+    "title": "BankrollMob's Freeroll",
+    "prize": "$150",
     "startsAt": "2026-12-06T16:00:00-03:00",
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
-  },
-  {
-    "room": "WPT Global",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-06T16:00:00-03:00",
-    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-06T16:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "BC Poker",
-    "title": "$100 Exclusive Freeroll",
-    "prize": "$100",
-    "startsAt": "2026-12-06T17:00:00-03:00",
-    "registerUrl": "https://bc.poker/a/POFFES",
-    "promoCode": "POFFES",
-    "password": "5287"
   },
   {
     "room": "888poker",
@@ -124,5 +79,32 @@
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": "SNOWMAN"
+  },
+  {
+    "room": "BC Poker",
+    "title": "$100 Exclusive Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-06T17:00:00-03:00",
+    "registerUrl": "https://bc.poker/a/POFFES",
+    "promoCode": "POFFES",
+    "password": "8743"
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T17:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-06T18:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
   }
 ]
