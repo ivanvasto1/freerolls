@@ -3,15 +3,6 @@
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
-    "startsAt": "2026-12-08T13:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
     "startsAt": "2026-12-08T14:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
@@ -45,15 +36,6 @@
     "password": "17325419"
   },
   {
-    "room": "888poker",
-    "title": "CasinoOrg $50 Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-08T17:00:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
-    "promoCode": null,
-    "password": "xm4stim3"
-  },
-  {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
@@ -61,6 +43,15 @@
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "CasinoOrg $50 Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-08T17:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": "xm4stim3"
   },
   {
     "room": "CoinPoker",
@@ -79,6 +70,15 @@
     "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
     "promoCode": null,
     "password": "LELPJH"
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-09T13:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
   },
   {
     "room": "WPT Global",
