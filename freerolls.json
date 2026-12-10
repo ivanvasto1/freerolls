@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "room": "ACR Poker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$200",
+    "startsAt": "2026-12-10T20:00:00-03:00",
+    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
+    "promoCode": null,
+    "password": "wpdfreerollingwp"
+  },
+  {
+    "room": "WPT Global",
+    "title": "CanadianPoker Freeroll | $100 GTD",
+    "prize": "$100",
+    "startsAt": "2026-12-10T22:00:00-03:00",
+    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
+    "promoCode": null,
+    "password": "toronto"
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-11T13:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-11T14:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "Poker 100$ Special Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-11T14:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$150",
+    "startsAt": "2026-12-11T14:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-11T15:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-11T16:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "CardsChat $100 Bronze Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-11T16:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": null
+  }
+]
