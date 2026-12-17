@@ -27,6 +27,15 @@
     "password": null
   },
   {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-17T15:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
     "room": "888poker",
     "title": "GamblersEmpireAtFacebook",
     "prize": "$100",
@@ -48,7 +57,7 @@
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
-    "startsAt": "2026-12-17T15:00:00-03:00",
+    "startsAt": "2026-12-17T16:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
@@ -75,7 +84,7 @@
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
-    "startsAt": "2026-12-17T16:00:00-03:00",
+    "startsAt": "2026-12-17T17:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
@@ -90,15 +99,6 @@
     "password": "xm4stim3"
   },
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-17T17:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "ACR Poker",
     "title": "TikTok Poker Throwdown",
     "prize": "$500",
@@ -106,5 +106,23 @@
     "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-17T18:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "ACR Poker",
+    "title": "LiveSponsors Poker December Series",
+    "prize": "$200",
+    "startsAt": "2026-12-17T18:30:00-03:00",
+    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
+    "promoCode": null,
+    "password": "KNKEDO"
   }
 ]
