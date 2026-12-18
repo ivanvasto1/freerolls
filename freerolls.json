@@ -1,32 +1,5 @@
 [
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-17T18:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "ACR Poker",
-    "title": "LiveSponsors Poker December Series",
-    "prize": "$200",
-    "startsAt": "2026-12-17T18:30:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "KNKEDO"
-  },
-  {
-    "room": "ACR Poker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$200",
-    "startsAt": "2026-12-17T20:00:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "wpdfreerollingwp"
-  },
-  {
     "room": "WPT Global",
     "title": "CanadianPoker Freeroll | $100 GTD",
     "prize": "$100",
