@@ -1,41 +1,5 @@
 [
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-18T18:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "888poker",
-    "title": "888poker Discord Special Freeroll",
-    "prize": "$500",
-    "startsAt": "2026-12-18T18:30:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "ACR Poker",
-    "title": "Flophouse Freebuy - $25 GTD",
-    "prize": "$25",
-    "startsAt": "2026-12-18T21:00:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "BELIEVE"
-  },
-  {
-    "room": "ACR Poker",
-    "title": "Checkcheck Freeroll",
-    "prize": "$250",
-    "startsAt": "2026-12-18T21:05:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "check7"
-  },
-  {
     "room": "ACR Poker",
     "title": "Checkcheck Freeroll",
     "prize": "$250",
@@ -63,11 +27,11 @@
     "password": null
   },
   {
-    "room": "GGPoker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$250",
+    "room": "888poker",
+    "title": "BonusCraft $100 PLO",
+    "prize": "$100",
     "startsAt": "2026-12-19T14:00:00-03:00",
-    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
   },
@@ -81,11 +45,47 @@
     "password": null
   },
   {
-    "room": "888poker",
-    "title": "BonusCraft $100 PLO",
-    "prize": "$100",
+    "room": "GGPoker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$250",
     "startsAt": "2026-12-19T14:00:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "GGPoker",
+    "title": "CChat Bronze $100 Freebuy",
+    "prize": "$100",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "GGPoker",
+    "title": "PokerDicas 6-Max Hyper Freeroll",
+    "prize": "$20",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "RedStar Poker",
+    "title": "Telegram Special Freeroll",
+    "prize": "€25",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://c.rsppartners.com/clickthrgh?btag=a_13233b_963l_99",
+    "promoCode": "POFFES",
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
   }
