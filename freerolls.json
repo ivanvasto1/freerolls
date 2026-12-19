@@ -1,14 +1,5 @@
 [
   {
-    "room": "BC Poker",
-    "title": "$100 Exclusive Freeroll",
-    "prize": "$100",
-    "startsAt": "2026-12-19T09:00:00-03:00",
-    "registerUrl": "https://bc.poker/a/POFFES",
-    "promoCode": "POFFES",
-    "password": "8743"
-  },
-  {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
@@ -16,6 +7,15 @@
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "GGPoker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$250",
+    "startsAt": "2026-12-19T14:00:00-03:00",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": "WPDFREEGG"
   },
   {
     "room": "888poker",
@@ -27,38 +27,11 @@
     "password": null
   },
   {
-    "room": "GGPoker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$250",
-    "startsAt": "2026-12-19T14:00:00-03:00",
-    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
     "startsAt": "2026-12-19T14:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "RedStar Poker",
-    "title": "Telegram Special Freeroll",
-    "prize": "€25",
-    "startsAt": "2026-12-19T15:00:00-03:00",
-    "registerUrl": "https://c.rsppartners.com/clickthrgh?btag=a_13233b_963l_99",
-    "promoCode": "POFFES",
-    "password": null
-  },
-  {
-    "room": "GGPoker",
-    "title": "GGPoker X Community Freeroll",
-    "prize": "$1000",
-    "startsAt": "2026-12-19T15:00:00-03:00",
-    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
     "promoCode": null,
     "password": null
   },
@@ -82,6 +55,24 @@
   },
   {
     "room": "GGPoker",
+    "title": "GGPoker X Community Freeroll",
+    "prize": "$1000",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "RedStar Poker",
+    "title": "Telegram Special Freeroll",
+    "prize": "€25",
+    "startsAt": "2026-12-19T15:00:00-03:00",
+    "registerUrl": "https://c.rsppartners.com/clickthrgh?btag=a_13233b_963l_99",
+    "promoCode": "POFFES",
+    "password": null
+  },
+  {
+    "room": "GGPoker",
     "title": "PokerDicas 6-Max Hyper Freeroll",
     "prize": "$20",
     "startsAt": "2026-12-19T15:00:00-03:00",
@@ -90,11 +81,11 @@
     "password": null
   },
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
+    "room": "888poker",
+    "title": "BankrollMob's Christmas Freeroll",
+    "prize": "$150",
     "startsAt": "2026-12-19T16:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
   },
@@ -108,11 +99,38 @@
     "password": null
   },
   {
-    "room": "888poker",
-    "title": "BankrollMob's Christmas Freeroll",
-    "prize": "$150",
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
     "startsAt": "2026-12-19T16:00:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-19T17:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "ACR Poker",
+    "title": "RakeTheRake Freeroll",
+    "prize": "$250",
+    "startsAt": "2026-12-19T17:30:00-03:00",
+    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-19T18:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
   }
