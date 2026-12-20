@@ -1,41 +1,5 @@
 [
   {
-    "room": "CoinPoker",
-    "title": "Freeroll Step [2] to ₮215 CoinMillion [2-Day]",
-    "prize": "$250",
-    "startsAt": "2026-12-20T12:05:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-20T13:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-20T14:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "WPT Global",
-    "title": "CardsChat $100 Bronze Level Freeroll",
-    "prize": "$100",
-    "startsAt": "2026-12-20T14:00:00-03:00",
-    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "888poker",
     "title": "RiverVIP Freeroll",
     "prize": "$50",
