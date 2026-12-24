@@ -1,12 +1,9 @@
 {
-  "last_found_at": "2026-12-24T02:43:21.540626+00:00",
+  "last_found_at": "2026-12-24T09:51:15.474323+00:00",
   "posted_today": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "rooms": {
-      "coinpoker": 1,
-      "redstar": 1,
-      "acr": 1,
-      "888poker": 1
+      "coinpoker": 1
     }
   }
 }
