@@ -1,23 +1,5 @@
 [
   {
-    "room": "ACR Poker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$200",
-    "startsAt": "2026-12-24T20:00:00-03:00",
-    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
-    "promoCode": null,
-    "password": "wpdfreerollingwp"
-  },
-  {
-    "room": "WPT Global",
-    "title": "CanadianPoker Freeroll | $100 GTD",
-    "prize": "$100",
-    "startsAt": "2026-12-24T22:00:00-03:00",
-    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
@@ -27,13 +9,13 @@
     "password": null
   },
   {
-    "room": "888poker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$150",
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
     "startsAt": "2026-12-25T14:00:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
-    "password": "wpddec"
+    "password": null
   },
   {
     "room": "888poker",
@@ -45,13 +27,13 @@
     "password": null
   },
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
+    "room": "888poker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$150",
     "startsAt": "2026-12-25T14:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
-    "password": null
+    "password": "wpddec"
   },
   {
     "room": "CoinPoker",
@@ -77,6 +59,42 @@
     "prize": "$50",
     "startsAt": "2026-12-25T16:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-25T17:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "GGPoker",
+    "title": "RakeTheRake Open Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-25T17:30:00-03:00",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-25T18:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "888poker Discord Special Freeroll",
+    "prize": "$500",
+    "startsAt": "2026-12-25T18:30:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
   }
