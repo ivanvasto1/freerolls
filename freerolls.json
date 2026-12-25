@@ -9,6 +9,15 @@
     "password": null
   },
   {
+    "room": "888poker",
+    "title": "Worldpokerdeals Exclusive Freeroll",
+    "prize": "$150",
+    "startsAt": "2026-12-25T14:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": "wpddec"
+  },
+  {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
@@ -27,19 +36,19 @@
     "password": null
   },
   {
-    "room": "888poker",
-    "title": "Worldpokerdeals Exclusive Freeroll",
-    "prize": "$150",
-    "startsAt": "2026-12-25T14:00:00-03:00",
-    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-25T15:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
-    "password": "wpddec"
+    "password": null
   },
   {
     "room": "CoinPoker",
     "title": "Level Up Freeroll",
     "prize": "$50",
-    "startsAt": "2026-12-25T15:00:00-03:00",
+    "startsAt": "2026-12-25T16:00:00-03:00",
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
@@ -50,15 +59,6 @@
     "prize": "$100",
     "startsAt": "2026-12-25T16:00:00-03:00",
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
-    "promoCode": null,
-    "password": null
-  },
-  {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-25T16:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
   },
@@ -97,5 +97,14 @@
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "ACR Poker",
+    "title": "Flophouse Freebuy - $25 GTD",
+    "prize": "$25",
+    "startsAt": "2026-12-25T21:00:00-03:00",
+    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
+    "promoCode": null,
+    "password": "BELIEVE"
   }
 ]
