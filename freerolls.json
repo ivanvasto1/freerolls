@@ -1,14 +1,5 @@
 [
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
-    "startsAt": "2026-12-25T13:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
-    "promoCode": null,
-    "password": null
-  },
-  {
     "room": "888poker",
     "title": "Worldpokerdeals Exclusive Freeroll",
     "prize": "$150",
@@ -33,7 +24,7 @@
     "startsAt": "2026-12-25T14:00:00-03:00",
     "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
     "promoCode": null,
-    "password": null
+    "password": "2Bubble23"
   },
   {
     "room": "CoinPoker",
@@ -106,5 +97,14 @@
     "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
     "promoCode": null,
     "password": "BELIEVE"
+  },
+  {
+    "room": "BC Poker",
+    "title": "$100 Exclusive Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-26T09:00:00-03:00",
+    "registerUrl": "https://bc.poker/a/POFFES",
+    "promoCode": "POFFES",
+    "password": "8743"
   }
 ]
