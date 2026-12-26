@@ -88,5 +88,41 @@
     "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
+  },
+  {
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
+    "startsAt": "2026-12-26T16:00:00-03:00",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "Freebuy PokerDicas 888",
+    "prize": "$50",
+    "startsAt": "2026-12-26T16:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "888poker",
+    "title": "BankrollMob's Christmas Freeroll",
+    "prize": "$150",
+    "startsAt": "2026-12-26T16:00:00-03:00",
+    "registerUrl": "https://ic.aff-handler.com/c/48676?sr=2025702",
+    "promoCode": null,
+    "password": null
+  },
+  {
+    "room": "ACR Poker",
+    "title": "TheNuts.com Bankroll Builder",
+    "prize": "$100",
+    "startsAt": "2026-12-26T16:05:00-03:00",
+    "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
+    "promoCode": null,
+    "password": "THENUTS"
   }
 ]
