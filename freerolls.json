@@ -45,11 +45,11 @@
     "password": null
   },
   {
-    "room": "GGPoker",
-    "title": "Freetips $150",
-    "prize": "$150",
+    "room": "CoinPoker",
+    "title": "Level Up Freeroll",
+    "prize": "$50",
     "startsAt": "2026-12-29T17:00:00-03:00",
-    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
+    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
     "promoCode": null,
     "password": null
   },
@@ -63,11 +63,11 @@
     "password": "xm4stim3"
   },
   {
-    "room": "CoinPoker",
-    "title": "Level Up Freeroll",
-    "prize": "$50",
+    "room": "GGPoker",
+    "title": "Freetips $150",
+    "prize": "$150",
     "startsAt": "2026-12-29T17:00:00-03:00",
-    "registerUrl": "https://record.coinpokeraffiliates.com/_FpCPzGFIZLTUOsjNOfgKeWNd7ZgqdRLk/5070/",
+    "registerUrl": "https://click.ggpartners.com/?serial=10665&creative_id=14177&anid=poffES",
     "promoCode": null,
     "password": null
   },
@@ -97,5 +97,14 @@
     "registerUrl": "https://go.wpnaffiliates.com/visit/?bta=236862&brand=americascardroom&afp=poffES",
     "promoCode": null,
     "password": "RRZMPJ"
+  },
+  {
+    "room": "WPT Global",
+    "title": "CardsChat $100 Bronze Level Freeroll",
+    "prize": "$100",
+    "startsAt": "2026-12-30T14:00:00-03:00",
+    "registerUrl": "https://tracking.wptpartners.com/visit/?bta=3&nci=5373&afp=2047",
+    "promoCode": null,
+    "password": null
   }
 ]
